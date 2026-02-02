@@ -1,0 +1,8 @@
+w = float(input())
+p = float(input())
+amt = w * p
+
+if w > 10:
+    amt *= 0.95
+
+print(amt)
